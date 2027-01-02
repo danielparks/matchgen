@@ -6,6 +6,8 @@ ignore = [
   "RUSTSEC-2024-0375",
   # crossbeam-epoch unsound (only used for benchmarks):
   "RUSTSEC-2026-0204",
+  # serde_json denial of service (only used for benchmarks and tests):
+  "RUSTSEC-2026-0650",
 ]
 
 [graph]
